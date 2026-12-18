@@ -1,14 +1,12 @@
 <h2 align="center"> Hi there, I'm Viktoriia :raising_hand: </h2>
-<h3 align="center"> QA Automation Engineer (Python) </h3>
+<h3 align="center"> QA Automation Engineer </h3>
 
 ___
 
 ### :trophy: :books: :computer: Brief information about me:
 
+- System Software QA Automation Engineer
 - Master's degree in [Applied Mechanics](https://mc.spbstu.ru/o_specialnosti_prikladnaya_mehanika/) from [St.Petersburg Polytechnic University](https://english.spbstu.ru/)
-- Programming experience in Python
-- Completed the course in Test Automation in Python by [QA.GURU](https://qa.guru/)
-- My projects in Test Automation are [here](#item-1)
 
 ___
 ### :envelope_with_arrow: Contact me on:
@@ -239,27 +237,6 @@ ____
   </tbody>
 </table>
 
-
-___
-<a id="item-1"></a>
-### :briefcase: :computer: :iphone: Examples of my projects
-
-<table width="100%" border='0'>
-  <tbody>
-    <tr>
-      <td><b>Type of tests</b></td>
-      <td><b>Github link</b></td>
-    </tr>
-    <tr>
-      <td><b>Web UI & API tests</b></td>
-      <td><a target="_blank" href="https://github.com/viktoriialav/selectel"><b>:computer: Selectel</b></a></td>
-    </tr>
-    <tr>
-      <td><b>Mobile UI tests</b></td>
-      <td><a target="_blank" href="https://github.com/viktoriialav/my_expenses"><b>:iphone: My Expenses</b></a></td>
-    </tr>
-  </tbody>
-</table>
 
 
 
